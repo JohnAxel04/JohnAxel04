@@ -41,6 +41,9 @@
   <a href="https://johnaxel04.github.io/WEB_PROFILE_ACTIVITY/">My Main Webpage Profile</a>
   </samp>
 </div>
+![JohnAxel04's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JohnAxel04&show_icons=true&theme=tokyonight&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JohnAxel04&layout=compact&theme=tokyonight)
 
 ---
 |                                                          |                                                               |
